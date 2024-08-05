@@ -17,6 +17,7 @@ Refactor del código a NextJS y Django.
 Modelos de Django.
 Creación de base de datos en supabase
 Primeras páginas y componentes para el front.
+Formularios.
 Conexión con base de datos.
 APIRest de Django.
 
