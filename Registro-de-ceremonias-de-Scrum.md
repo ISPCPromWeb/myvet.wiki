@@ -54,7 +54,7 @@ Falta de tiempo para analizar. Fui haciendo sobre la marcha.
 Utilizar el calendario propuesto y pedir ayuda
 
 
-## Sprint 3
+## Sprint 2
 
 Tuve que hacer un refactor del front y un poco del back porque había desprolijidades
 Dispuse mucho tiempo en lo responsive de todas las páginas ya que lo había panteado screen-first en vez de movile-first
