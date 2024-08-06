@@ -20,6 +20,7 @@ Primeras páginas y componentes para el front.
 Formularios.
 Conexión con base de datos.
 APIRest de Django.
+Autenticación Django.
 
 ## Sprint 2 Planning (20/07 al 03/08
 
